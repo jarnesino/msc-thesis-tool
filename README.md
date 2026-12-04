@@ -1,6 +1,6 @@
 # Runtime Verification for SSPs
 
-[https://bibliotecadigital.exactas.uba.ar/download/seminario/seminario_nCOM000897_Arnesino.pdf]([url](https://bibliotecadigital.exactas.uba.ar/download/seminario/seminario_nCOM000897_Arnesino.pdf))
+[https://bibliotecadigital.exactas.uba.ar/download/seminario/seminario_nCOM000897_Arnesino.pdf](https://bibliotecadigital.exactas.uba.ar/download/seminario/seminario_nCOM000897_Arnesino.pdf)
 
 ## Project Setup in Ubuntu
 
